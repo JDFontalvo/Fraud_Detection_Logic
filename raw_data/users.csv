@@ -1,0 +1,101 @@
+user_id,full_name,city_residence,risk_score,created_at
+bf8eb60b,Ever Correa,Medellín,0.48,2024-11-06 22:55:35.593647
+d611161d,Mery Ana Ruiz,Cartagena,0.78,2024-11-26 04:34:37.114965
+d9f52888,María Carvajal Torres,Cali,0.01,2024-09-16 03:31:07.393007
+746d40f9,Francisco José Pacheco,Bogotá,0.4,2024-09-01 20:21:11.575631
+d6f890a3,Luis Fonseca Pineda,Pereira,0.62,2025-01-27 03:07:08.379166
+d1dea2a9,Fernando Torres,Medellín,0.24,2025-01-10 17:51:20.264363
+d965134b,Alejandro Didier Escobar,Bucaramanga,0.6,2025-05-07 14:09:35.305053
+42017709,Mercedes Herrera,Medellín,0.06,2024-05-19 09:28:19.295528
+d82e1a40,Laura Beltrán Arango,Cali,0.53,2024-10-27 02:29:16.933787
+ba849bd1,Leonardo Manuel Jiménez,Pereira,0.34,2024-10-26 21:35:29.841688
+e3ce5ab0,Freddy Hernández Alarcón,Barranquilla,0.12,2025-01-04 23:17:41.885164
+95fadfe5,Jairo Javier Torres,Pereira,0.37,2024-12-29 08:21:22.124767
+dea8141a,Juan Espinosa Toro,Cali,0.42,2025-04-24 20:48:42.841341
+77b082aa,Luz Esperanza Prada Suárez,Bucaramanga,0.61,2025-02-02 01:49:06.802528
+ae242d61,Deisy María Ruiz Buitrago,Pereira,0.07,2025-04-27 19:47:35.294869
+2564aa47,Paola Ana Murillo,Barranquilla,0.35,2024-07-01 22:32:27.718114
+90fe99b1,Carlos Brian Perea Durán,Cali,0.91,2024-09-05 22:41:17.238739
+244fe9f0,César Ospina,Cartagena,0.99,2024-12-29 20:44:39.655472
+1b65aa90,Beatriz Elena Serrano Torres,Bogotá,0.54,2024-10-06 17:20:42.484619
+b8912c94,Marcela Marina Pinzón Corredor,Cali,0.55,2024-12-10 01:24:58.995241
+3028ecb1,Lorena Eliana Perea,Barranquilla,0.84,2024-09-02 02:24:59.555991
+b410a3c2,José Daniel Castro Reyes,Bogotá,0.82,2025-02-19 05:54:21.954401
+c59b6859,Rocío Claudia Mesa Páez,Bucaramanga,0.18,2024-08-01 00:31:40.246158
+37964093,Paula Esmeralda Giraldo Rodríguez,Bucaramanga,0.44,2024-08-05 03:22:45.794820
+ea94aafa,Edgar José Martínez Amaya,Medellín,0.72,2025-03-01 01:00:45.833289
+1c4d8082,Raúl Esteban García Rodríguez,Barranquilla,0.07,2024-09-08 20:19:22.713658
+bf28eb5e,Jhony Pedro Rosero Mendoza,Bucaramanga,0.84,2024-09-30 06:33:47.379827
+d4659371,Smith Rincón,Bucaramanga,0.99,2025-04-02 13:09:51.451060
+ce59fc02,Olga Mena,Bucaramanga,0.04,2025-04-28 06:01:57.408445
+3f044920,Silvia Isabel Muñoz Díaz,Medellín,0.23,2025-02-27 14:38:16.134147
+8bee5ed4,María Angarita,Cali,0.28,2025-01-09 03:17:52.838666
+503d1509,Andrea López Moreno,Bucaramanga,0.3,2024-09-18 23:45:32.160623
+9ae97bdf,Natalia María Delgado Navarro,Bogotá,0.68,2024-11-02 15:16:36.581099
+c6df390b,Yésica Irma Ortiz,Cartagena,0.7,2024-12-16 01:58:02.946496
+b6a862d9,Rodolfo Jairo Velásquez,Bogotá,0.9,2025-05-03 02:09:41.544358
+52977b2c,Luz Claudia Orozco Pérez,Cartagena,0.78,2024-06-04 03:38:22.303499
+8475d4f5,Javier Luis Bonilla Ruiz,Cartagena,0.24,2025-04-27 13:36:50.060462
+0c763893,Consuelo Benavides,Barranquilla,0.52,2025-03-16 10:24:18.097266
+cd9efef5,Felipe David Orozco,Cartagena,0.45,2025-03-24 04:38:26.478628
+46c41550,María Díaz Toro,Bucaramanga,0.75,2025-05-02 16:57:00.052987
+e0ce1835,Diana Luz Angulo Parada,Barranquilla,0.24,2024-08-04 15:29:02.975906
+8624ca5d,María Rodríguez,Cali,0.95,2024-07-07 18:28:53.738689
+90d950bb,David Rosero Pinto,Bucaramanga,0.37,2024-12-01 16:59:13.056816
+86d5ca19,Jesús Martínez Bravo,Pereira,0.41,2024-06-16 14:40:46.558310
+a67a7809,Enrique Armando Vanegas,Cali,0.98,2024-11-22 19:45:23.445208
+6a087bdd,David Javier Flórez Gómez,Medellín,0.91,2025-01-03 18:20:40.846742
+77ba54e1,Jhon Miguel Serna,Cartagena,0.25,2024-09-07 09:39:46.517286
+bc8199a9,Estefanía Jazmín Valencia,Cartagena,0.95,2025-01-29 23:18:51.644253
+b6efcaab,Flor Herrera,Medellín,0.87,2024-11-12 20:21:27.074200
+b925463e,Freddy Guerra,Bucaramanga,0.1,2024-07-04 21:27:21.150449
+d7880a03,María López,Bogotá,0.5,2024-06-19 09:53:22.867394
+448b3cb4,Sandra Benavides,Barranquilla,0.49,2025-04-28 12:17:29.580204
+f334d452,Javier Mauricio Rojas,Bucaramanga,0.21,2025-01-21 04:24:22.440871
+afdc10be,Aida García Fernández,Cali,0.14,2025-02-26 10:02:12.995352
+467e2b37,Cecilia Camacho,Bucaramanga,0.27,2024-10-17 18:22:08.697427
+cf58ae83,Eduardo Muñoz,Bucaramanga,0.17,2024-06-23 18:18:52.952760
+622d113b,Luis Luis González Ramírez,Barranquilla,0.84,2025-03-21 07:25:07.210135
+8a7759a5,Ligia Parra Moreno,Medellín,0.22,2024-09-22 10:53:23.782361
+2da57601,Mary Narváez Marín,Barranquilla,0.47,2024-07-19 21:48:52.128713
+02434c75,Anderson Alarcón,Cartagena,0.24,2024-05-25 15:44:39.249752
+641a3825,Jorge Pedro Jiménez Rojas,Medellín,0.73,2024-11-24 06:28:52.548433
+0c3377c5,Paulina Mónica Ortega,Cali,0.65,2025-04-11 14:48:43.206578
+f13bd8fc,Uriel Jonathan Sierra Sierra,Pereira,0.7,2024-11-16 02:05:13.937493
+4f1fe724,Sergio Luis Rincón,Cali,0.23,2025-04-25 11:03:39.909588
+e3e00ba0,Andrés Dario Pardo,Pereira,0.43,2025-03-21 11:23:54.037294
+727a556f,Antonio José Morales,Cartagena,0.74,2025-02-04 04:44:30.379184
+d095fe48,Felipe Yepes Barragán,Bogotá,0.24,2024-12-21 18:32:00.452528
+a38d6a0c,Orlando Omar Ruiz Arteaga,Barranquilla,0.16,2024-11-27 18:00:58.493169
+e7ba4381,Eduardo Edward Páez López,Bogotá,0.02,2024-10-05 17:06:16.884971
+b667e7c8,Milena Guevara Guzmán,Medellín,0.17,2024-08-09 20:11:30.847118
+965e8758,Carlos Alexander Mendoza Palacios,Medellín,0.16,2025-04-23 07:14:20.041095
+6ca60162,Patricia Gaviria Agudelo,Medellín,0.07,2024-10-11 11:35:15.817904
+4a1f6db5,Ana García Mercado,Medellín,0.31,2025-02-19 10:22:32.976335
+6d336388,Margarita Vélez,Pereira,0.97,2024-06-24 10:38:12.804641
+1f6f6d3c,Cristina Johana Ortiz Pérez,Cartagena,0.32,2024-12-08 11:29:13.118773
+d9e481fa,Enith Inés Gil Mendoza,Cali,0.29,2024-07-18 02:41:05.819567
+d257b118,Óscar Castro Rodríguez,Barranquilla,0.56,2024-07-22 22:53:36.833668
+5f0d4d2a,Natalia Yina Portilla Benítez,Pereira,0.1,2025-04-08 05:32:33.746656
+35c794de,Stella Deisy Álvarez,Pereira,0.8,2024-12-15 01:17:29.198378
+4114bd59,Rosa Marcela Torres Gómez,Bucaramanga,0.1,2024-06-22 00:03:38.117538
+17603187,Patricia Muñoz,Pereira,0.17,2024-09-17 22:56:36.144736
+27b08bf9,Mauricio José Gómez Torres,Bogotá,0.4,2025-04-10 16:35:16.859588
+275db5e5,Jhonatan Martínez Agudelo,Bucaramanga,0.22,2024-10-10 12:16:08.659156
+82113ff8,Cecilia Sofía Gil,Bogotá,0.67,2024-10-09 04:00:40.324335
+30f753b8,Elena Martínez,Barranquilla,0.59,2024-10-28 08:00:13.430514
+bf1c35b2,Sandra Esperanza Giraldo Soto,Cartagena,0.82,2025-01-29 22:42:53.727760
+57f0bb7b,Yaneth Gloria Arias Rincón,Pereira,0.75,2024-07-03 19:23:55.022438
+925a4503,Luz Beltrán,Barranquilla,0.84,2025-05-08 19:55:16.894372
+e574c602,José Arias Córdoba,Bogotá,0.06,2024-09-07 18:16:21.810017
+2521e4cb,Ana Velandia Mesa,Bogotá,0.5,2025-01-23 22:42:35.733131
+fe19a324,David Ardila Polo,Pereira,0.02,2025-02-13 07:48:09.801528
+36107388,Gloria María Chaparro,Cali,0.24,2024-06-26 16:40:58.035004
+b7b92a92,Edgar Gómez Ortiz,Cartagena,0.08,2024-10-13 11:54:03.375437
+8de3aea3,Eduardo Fernando Ramírez,Cali,0.88,2024-08-27 04:06:31.568784
+bfd3b99b,Gildardo Velasco Nieto,Cartagena,0.64,2025-03-10 12:06:35.769764
+11944514,Óscar Camilo Rueda,Pereira,0.35,2024-07-06 16:11:15.795012
+b1740374,Cristian Páez,Cali,0.37,2024-10-05 03:21:57.406593
+34e3cd0b,James Gutiérrez Quintero,Medellín,0.53,2024-08-11 02:04:46.103992
+4055af87,John Ruiz Sierra,Barranquilla,0.82,2024-10-23 03:46:47.282128
+ee6f078e,Frank Prieto Ramírez,Cartagena,0.09,2025-01-12 02:13:58.864498
